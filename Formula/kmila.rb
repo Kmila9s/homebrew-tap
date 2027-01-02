@@ -1,5 +1,5 @@
 # Written by Kmila's release pipeline (Kmila9s/Kmila, ci/channels/render.py) from the GPG-signed SHA256SUMS of
-# release v3.4.0. Do not edit by hand: the next release overwrites it.
+# release v3.4.1. Do not edit by hand: the next release overwrites it.
 class Kmila < Formula
   desc "Simulate, check and synthesize VHDL designs from the terminal"
   homepage "https://kmila.com.mx"
@@ -7,22 +7,22 @@ class Kmila < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.0/kmila-cli-v3.4.0-osx-arm64.tar.gz"
-      sha256 "73b8095652f92ea17646194f3f9c83e3899c64f343c1d6d847ccc7b771c03502"
+      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.1/kmila-cli-v3.4.1-osx-arm64.tar.gz"
+      sha256 "14d6cd4dfced1be34655d9cbbb0725e6f2cde74d98c3a9a999f2172f2c05c297"
     end
     on_intel do
-      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.0/kmila-cli-v3.4.0-osx-x64.tar.gz"
-      sha256 "28529f2c05f3a4b85d6d7979e86667850fd67889000c345c19d0e2a59649b6b3"
+      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.1/kmila-cli-v3.4.1-osx-x64.tar.gz"
+      sha256 "fba162a6f684b49ce5abe7f6b8fc093885668cb403404c975ed2795b454a5c25"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.0/kmila-cli-v3.4.0-linux-arm64.tar.gz"
-      sha256 "7ccf004be9f3c108ff8b74873714780796cc410138d372a30345d1c14af61e7c"
+      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.1/kmila-cli-v3.4.1-linux-arm64.tar.gz"
+      sha256 "31d5980ec67a58b8e3887c874e14e3cafbc6afe2beacb8166b953ec2b4e47495"
     end
     on_intel do
-      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.0/kmila-cli-v3.4.0-linux-x64.tar.gz"
-      sha256 "b35f508e6e3e135596bfdcdb71f6d733dc06c4e433157d4ed0bc860d58be2a4d"
+      url "https://github.com/Kmila9s/Kmila/releases/download/v3.4.1/kmila-cli-v3.4.1-linux-x64.tar.gz"
+      sha256 "c8c9bb425c581aa6ca61a39d5c8424afb6b2596d3131c5588eec5f3e6f66069b"
     end
   end
 
